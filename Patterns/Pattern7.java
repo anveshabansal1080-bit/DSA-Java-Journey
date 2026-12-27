@@ -4,7 +4,7 @@ public class Pattern7 {
             for(int j=1;j<=4-i;j++){  //spaces
                 System.out.print(" ");
             }
-            for(int j=1;j<=2*i-1;j++){
+            for(int j=1;j<=2*i-1;j++){  //stars
                 System.out.print("*");
             }
             System.out.println();

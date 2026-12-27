@@ -5,7 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a88c6570-64a9-462e-9545-4ef357abd7f2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Patterns/Pattern10.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/Pattern12.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/Pattern8.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/Pattern9.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Patterns/Pattern7.java" beforeDir="false" afterPath="$PROJECT_DIR$/Patterns/Pattern7.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -86,6 +91,9 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3LQJOzrPPehdm96BUZt7AF6F8pS" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -93,13 +101,20 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Pattern1.executor": "Run",
+    "Application.Pattern10.executor": "Run",
+    "Application.Pattern11.executor": "Run",
+    "Application.Pattern12.executor": "Run",
     "Application.Pattern2.executor": "Run",
     "Application.Pattern3.executor": "Run",
     "Application.Pattern4.executor": "Run",
     "Application.Pattern5.executor": "Run",
     "Application.Pattern6.executor": "Run",
+    "Application.Pattern7.executor": "Run",
+    "Application.Pattern8.executor": "Run",
+    "Application.Pattern9.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
